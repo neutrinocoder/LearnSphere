@@ -1,0 +1,7 @@
+{
+  "name": "LearnSphere: AI-Powered Learning Games",
+  "description": "An interactive web application that uses AI to generate fun learning games like quizzes, flashcards, and fill-in-the-blanks from any topic or text you provide. Master new subjects in an engaging way!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
